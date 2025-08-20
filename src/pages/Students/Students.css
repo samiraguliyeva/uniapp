@@ -1,0 +1,23 @@
+.create-student-btn {
+    background-color: rgb(177, 186, 232);
+    color: #000;
+    display: inline-block;
+    height: 40px;
+    border-radius: 20px;
+    padding-left: 16px;
+    padding-right: 16px;
+    font-size: 14px;
+    text-decoration: none;
+    line-height: 38px;
+    font-weight: bold;
+}
+
+.edit-student {
+    display: inline-block;
+    background-color: orange;
+    border: 0;
+    padding: 10px;
+    border-radius: 12px;
+    margin-right: 12px;
+    text-decoration: none;
+}
